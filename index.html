@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free Overdue Invoice Email Generator — Calm, Firm Templates (No Signup)</title>
+  <meta name="description" content="Generate calm, firm overdue invoice reminder emails in 10 seconds. Day 3 nudge, Day 7 direct ask, Day 14 pause-work notice, Day 30 final notice, deposit request & scope-creep pushback. Free, no signup." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What should I say instead of 'just checking in' on an overdue invoice?","acceptedAnswer":{"@type":"Answer","text":"State the exact invoice number, amount, and original due date, share the payment link again, and ask one direct question: 'Could you confirm a payment date?'"}},
+    {"@type":"Question","name":"When should I pause work for an unpaid invoice?","acceptedAnswer":{"@type":"Answer","text":"Typically after 14 days overdue and two unanswered reminders. Frame it calmly as standard policy rather than a personal threat."}}
+  ]}
+  </script>
+  <style>
+    :root { --bg:#0B0F17; --card:#131926; --card2:#192132; --line:rgba(255,255,255,.10); --ink:#F8FAFC; --muted:#94A3B8; --amber:#F5A623; --green:#10B981; --display:"Plus Jakarta Sans",Inter,system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Inter,system-ui,sans-serif; background:radial-gradient(900px 500px at 15% 0%,rgba(245,166,35,.12),transparent 60%),radial-gradient(700px 500px at 90% 10%,rgba(16,185,129,.10),transparent 60%),var(--bg); color:var(--ink); line-height:1.5; min-height:100vh; }
+    .wrap { max-width:1080px; margin:0 auto; padding:28px 20px 72px; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:36px; flex-wrap:wrap; }
+    .brand { font-family:var(--display); font-weight:800; font-size:18px; color:var(--ink); text-decoration:none; }
+    .brand span { color:var(--amber); }
+    .nav-links { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; padding:8px 14px; border-radius:99px; border:1px solid transparent; }
+    .nav-links a.active { color:var(--ink); background:rgba(255,255,255,.06); border-color:var(--line); }
+    .nav-links a.cta-sm { background:var(--amber); color:#0B0F17; font-weight:700; }
+    header { text-align:center; max-width:740px; margin:0 auto 32px; }
+    .pill { display:inline-block; font-family:var(--mono); font-size:12px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; padding:7px 14px; border-radius:99px; background:rgba(16,185,129,.14); color:#6EE7B7; border:1px solid rgba(16,185,129,.38); margin-bottom:16px; }
+    h1 { font-family:var(--display); font-size:clamp(30px,5vw,48px); line-height:1.08; letter-spacing:-.03em; margin-bottom:14px; }
+    h1 span { color:var(--amber); }
+    header p { color:var(--muted); font-size:17px; }
+    .stages { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin:24px 0 28px; }
+    .st { background:var(--card); color:#CBD5E1; border:1px solid var(--line); padding:10px 16px; border-radius:12px; font-size:14px; font-weight:600; cursor:pointer; transition:.15s; }
+    .st:hover { border-color:rgba(245,166,35,.45); }
+    .st.active { background:var(--amber); color:#0B0F17; border-color:var(--amber); }
+    .grid { display:grid; grid-template-columns:1fr 1.18fr; gap:22px; align-items:start; }
+    @media(max-width:860px){ .grid{ grid-template-columns:1fr; } }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; box-shadow:0 24px 60px rgba(0,0,0,.35); }
+    .panel h2 { font-family:var(--display); font-size:18px; margin-bottom:16px; display:flex; align-items:center; justify-content:space-between; }
+    .field { margin-bottom:14px; }
+    .row2 { display:grid; grid-template-columns:1fr 1fr; gap:12px; }
+    label { display:block; font-size:12px; font-weight:600; color:var(--muted); margin-bottom:6px; font-family:var(--mono); text-transform:uppercase; letter-spacing:.05em; }
+    input, select { width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); font-size:15px; outline:none; }
+    input:focus, select:focus { border-color:var(--amber); }
+    .subj-box { background:var(--card2); border:1px solid var(--line); border-radius:12px; padding:12px 14px; margin-bottom:12px; font-family:var(--mono); font-size:13.5px; color:#FDE68A; display:flex; justify-content:space-between; gap:10px; align-items:center; }
+    pre { white-space:pre-wrap; word-wrap:break-word; font-family:Inter,system-ui,sans-serif; font-size:15px; line-height:1.62; background:var(--bg); border:1px solid var(--line); border-radius:14px; padding:18px; color:#E2E8F0; min-height:270px; }
+    .actions { display:flex; gap:10px; flex-wrap:wrap; margin-top:16px; }
+    button.btn, a.btn { flex:1; min-width:140px; text-align:center; text-decoration:none; padding:13px 18px; border-radius:12px; font-weight:700; font-size:15px; cursor:pointer; border:none; transition:.15s; }
+    .btn-primary { background:var(--amber); color:#0B0F17; }
+    .btn-primary.done { background:var(--green); color:#052012; }
+    .btn-ghost { background:var(--card2); color:var(--ink); border:1px solid var(--line); }
+    .upgrade { margin-top:34px; display:grid; grid-template-columns:1.4fr 1fr; gap:18px; }
+    @media(max-width:860px){ .upgrade{ grid-template-columns:1fr; } }
+    .up-card { background:linear-gradient(145deg,#151C2B,#101521); border:1.5px solid rgba(245,166,35,.40); border-radius:22px; padding:28px; }
+    .up-card.alt { border-color:rgba(16,185,129,.40); background:linear-gradient(145deg,#0E1E19,#0B1412); }
+    .up-tag { font-family:var(--mono); font-size:11.5px; font-weight:700; color:var(--amber); letter-spacing:.08em; text-transform:uppercase; }
+    .up-card.alt .up-tag { color:#34D399; }
+    .up-card h3 { font-family:var(--display); font-size:24px; margin:8px 0 10px; }
+    .up-card ul { list-style:none; margin:12px 0 20px; color:#CBD5E1; font-size:14.5px; display:flex; flex-direction:column; gap:7px; }
+    .up-card li::before { content:"✓ "; color:var(--green); font-weight:800; }
+    .up-btn { display:inline-block; padding:13px 22px; border-radius:12px; background:var(--amber); color:#0B0F17; text-decoration:none; font-weight:800; font-size:15px; }
+    .up-card.alt .up-btn { background:#25D366; color:#052012; }
+    footer { text-align:center; color:#64748B; font-size:13px; margin-top:42px; }
+    .hint { font-size:12px; color:#64748B; margin-top:10px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./">Get-Paid <span>Tools</span></a>
+      <div class="nav-links">
+        <a class="active" href="./">Invoice Email Generator</a>
+        <a href="./dm-replies.html">DM &amp; WhatsApp Replies</a>
+        <a class="cta-sm" href="https://jarvismind5.gumroad.com/l/srcozv" target="_blank" rel="noopener">All 45 Scripts — $19</a>
+      </div>
+    </nav>
+
+    <header>
+      <div class="pill">100% Free • No Signup • Runs in Your Browser</div>
+      <h1>Free Overdue Invoice<br/><span>Email Generator</span></h1>
+      <p>Stop typing “just checking in” and apologizing for money you already earned. Pick your stage, fill the blanks, and copy a calm, firm email in 10 seconds.</p>
+    </header>
+
+    <div class="stages" id="stages"></div>
+
+    <div class="grid">
+      <div class="panel">
+        <h2>Your Details <span style="font-family:var(--mono);font-size:12px;color:var(--muted);">LIVE PREVIEW</span></h2>
+        <div class="row2">
+          <div class="field"><label>Client Name</label><input id="client" value="Alex" /></div>
+          <div class="field"><label>Your Name</label><input id="you" value="Sam" /></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Invoice #</label><input id="inv" value="INV-104" /></div>
+          <div class="field"><label>Amount</label><input id="amt" value="$2,400" /></div>
+        </div>
+        <div class="row2">
+          <div class="field"><label>Project Name</label><input id="proj" value="Website Redesign" /></div>
+          <div class="field"><label>Original Due Date</label><input id="due" value="Dec 14" /></div>
+        </div>
+        <div class="field"><label>Payment Link (optional)</label><input id="link" placeholder="https://pay.stripe.com/..." value="https://your-payment-link.com" /></div>
+        <div class="field"><label>New Deadline / Pause Date</label><input id="deadline" value="Friday, Jan 3" /></div>
+        <p class="hint">Nothing leaves your device. Zero tracking, zero accounts.</p>
+      </div>
+
+      <div class="panel">
+        <h2>Ready-to-Send Email</h2>
+        <div class="subj-box">
+          <span id="subjOut"></span>
+          <button class="btn btn-ghost" style="flex:0 0 auto;min-width:0;padding:7px 12px;font-size:12.5px;" onclick="copyText(document.getElementById('subjOut').textContent,this,'Copied')">Copy Subject</button>
+        </div>
+        <pre id="bodyOut"></pre>
+        <div class="actions">
+          <button class="btn btn-primary" id="copyBtn" onclick="copyText(fullBody,this,'Copied! ✓')">Copy Email Body</button>
+          <a class="btn btn-ghost" id="mailtoBtn" href="#">Open in Email App</a>
+          <a class="btn btn-ghost" id="gmailBtn" href="#" target="_blank" rel="noopener">Open in Gmail</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="upgrade">
+      <div class="up-card">
+        <div class="up-tag">Need the full system?</div>
+        <h3>Freelancer Get-Paid Swipe File — $19</h3>
+        <p style="color:#94A3B8;font-size:15px;">45 calm, firm scripts covering the entire client money lifecycle — one-time download, no subscription.</p>
+        <ul>
+          <li>Upfront 50% deposits &amp; scope-lock scripts</li>
+          <li>Pre-due, Day 3, Day 7, Day 14 &amp; Day 30 follow-ups</li>
+          <li>Pause-work, withhold-files &amp; payment-plan templates</li>
+          <li>Scope-creep pushback + clean 29-page PDF + Offline Copy App</li>
+        </ul>
+        <a class="up-btn" href="https://jarvismind5.gumroad.com/l/srcozv" target="_blank" rel="noopener">Get All 45 Scripts — $19 →</a>
+      </div>
+      <div class="up-card alt">
+        <div class="up-tag">Sell on WhatsApp or IG DMs?</div>
+        <h3>60 WhatsApp &amp; DM Sales Replies — $9</h3>
+        <p style="color:#94A3B8;font-size:15px;">Turn “how much?” and “too expensive” messages into confirmed orders without sounding pushy.</p>
+        <ul>
+          <li>60 ready replies in 6 categories</li>
+          <li>Price + question, objection &amp; follow-up scripts</li>
+          <li>Clean PDF + Offline 1-tap Copy App</li>
+          <li>7-day refund guarantee</li>
+        </ul>
+        <a class="up-btn" href="https://jarvismind5.gumroad.com/l/uiumwf" target="_blank" rel="noopener">Get All 60 Replies — $9 →</a>
+      </div>
+    </div>
+
+    <footer>Free tool built for freelancers worldwide · Instant templates without the awkwardness</footer>
+  </div>
+
+  <script>
+    const TEMPLATES = [
+      { id:"day3", label:"Day 3 • Light Nudge", subj:d=>`Quick nudge: invoice ${d.inv} is past due`,
+        body:d=>`Hi ${d.client},\n\nI noticed invoice ${d.inv} (${d.amt}) was due on ${d.due} and doesn't look like it's come through yet.\n\nTotally possible it got buried — here's the payment link: ${d.link}\n\nIf there's an issue on your end, just let me know and I'll help sort it out.\n\nThanks,\n${d.you}` },
+      { id:"day7", label:"Day 7 • Direct Ask", subj:d=>`Following up: invoice ${d.inv} (7 days overdue)`,
+        body:d=>`Hi ${d.client},\n\nI'm following up on invoice ${d.inv} for ${d.amt}, which was due on ${d.due}. It's now a week past due.\n\nCould you confirm a specific payment date by replying to this email? Here's the link again for convenience: ${d.link}\n\nThank you,\n${d.you}` },
+      { id:"day14", label:"Day 14 • Pause Work", subj:d=>`Pausing work on ${d.proj} until payment is received`,
+        body:d=>`Hi ${d.client},\n\nBecause invoice ${d.inv} (${d.amt}, due ${d.due}) remains unpaid, I'm pausing work on ${d.proj} as of ${d.deadline}.\n\nThis is not personal — it's simply my standard policy so I can manage my schedule fairly. Once payment clears here: ${d.link}, I'll jump right back in.\n\nBest,\n${d.you}` },
+      { id:"day30", label:"Day 30 • Final Notice", subj:d=>`Final reminder: invoice ${d.inv} (${d.amt})`,
+        body:d=>`Hi ${d.client},\n\nThis is a final reminder regarding invoice ${d.inv} for ${d.amt}, originally due on ${d.due}.\n\nPlease arrange payment by ${d.deadline} using this link: ${d.link}\n\nIf payment isn't received by then, I will need to escalate this through formal recovery channels. Please let me know today if there is a blocker holding up processing.\n\nRegards,\n${d.you}` },
+      { id:"scope", label:"Scope Creep Pushback", subj:d=>`Happy to add this — quick quote for ${d.proj}`,
+        body:d=>`Hi ${d.client},\n\nThanks for flagging this — that's a great idea for ${d.proj}.\n\nThat addition sits outside our original agreed scope, so I'm happy to quote it separately at ${d.amt}. If you reply "approved," I'll schedule it right away and update the invoice.\n\nBest,\n${d.you}` },
+      { id:"deposit", label:"50% Deposit Ask", subj:d=>`Quick step before we kick off ${d.proj}`,
+        body:d=>`Hi ${d.client},\n\nLooking forward to working on ${d.proj} with you.\n\nBefore I block time in my calendar and get started, I collect a 50% deposit (${d.amt}). You can pay it here: ${d.link}\n\nOnce that lands, I'll confirm our start date and share the first milestone.\n\nBest,\n${d.you}` },
+    ];
+    let cur = TEMPLATES[0];
+    let fullSubj = "", fullBody = "";
+    const stagesEl = document.getElementById("stages");
+    TEMPLATES.forEach(t => {
+      const b = document.createElement("button");
+      b.className = "st" + (t.id === cur.id ? " active" : "");
+      b.textContent = t.label;
+      b.onclick = () => { cur = t; [...stagesEl.children].forEach(c => c.classList.remove("active")); b.classList.add("active"); render(); };
+      stagesEl.appendChild(b);
+    });
+    function vals() {
+      return {
+        client: document.getElementById("client").value.trim() || "[Client Name]",
+        you: document.getElementById("you").value.trim() || "[Your Name]",
+        inv: document.getElementById("inv").value.trim() || "[INV-###]",
+        amt: document.getElementById("amt").value.trim() || "[Amount]",
+        proj: document.getElementById("proj").value.trim() || "[Project]",
+        due: document.getElementById("due").value.trim() || "[Due Date]",
+        link: document.getElementById("link").value.trim() || "[Payment Link]",
+        deadline: document.getElementById("deadline").value.trim() || "[Date]",
+      };
+    }
+    function render() {
+      const d = vals();
+      fullSubj = cur.subj(d);
+      fullBody = cur.body(d);
+      document.getElementById("subjOut").textContent = fullSubj;
+      document.getElementById("bodyOut").textContent = fullBody;
+      document.getElementById("mailtoBtn").href = `mailto:?subject=${encodeURIComponent(fullSubj)}&body=${encodeURIComponent(fullBody)}`;
+      document.getElementById("gmailBtn").href = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(fullSubj)}&body=${encodeURIComponent(fullBody)}`;
+    }
+    ["client","you","inv","amt","proj","due","link","deadline"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    function copyText(txt, btn, doneLabel) {
+      navigator.clipboard.writeText(txt).then(() => {
+        const old = btn.textContent;
+        btn.textContent = doneLabel; btn.classList.add("done");
+        setTimeout(() => { btn.textContent = old; btn.classList.remove("done"); }, 1400);
+      });
+    }
+    render();
+  </script>
+</body>
+</html>

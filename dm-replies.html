@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Free WhatsApp &amp; DM Sales Reply Generator — Turn "How Much?" Into Orders</title>
+  <meta name="description" content="Stop losing buyers with one-word price replies. Generate warm, high-converting WhatsApp and Instagram DM replies in 5 seconds. Free, no signup." />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@700;800&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root { --bg:#0B141A; --card:#132029; --line:rgba(255,255,255,.10); --ink:#F8FAFC; --muted:#9AB0BA; --green:#25D366; --amber:#F5A623; --display:"Plus Jakarta Sans",Inter,system-ui,sans-serif; --mono:"JetBrains Mono",ui-monospace,monospace; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:Inter,system-ui,sans-serif; background:radial-gradient(900px 500px at 15% 0%,rgba(37,211,102,.13),transparent 60%),radial-gradient(700px 500px at 90% 10%,rgba(124,92,252,.13),transparent 60%),var(--bg); color:var(--ink); line-height:1.5; }
+    .wrap { max-width:1040px; margin:0 auto; padding:28px 20px 72px; }
+    nav { display:flex; align-items:center; justify-content:space-between; gap:14px; margin-bottom:36px; flex-wrap:wrap; }
+    .brand { font-family:var(--display); font-weight:800; font-size:18px; color:var(--ink); text-decoration:none; } .brand span { color:var(--green); }
+    .nav-links { display:flex; gap:10px; flex-wrap:wrap; }
+    .nav-links a { color:var(--muted); text-decoration:none; font-size:14px; font-weight:600; padding:8px 14px; border-radius:99px; border:1px solid transparent; }
+    .nav-links a.active { color:var(--ink); background:rgba(255,255,255,.06); border-color:var(--line); }
+    .nav-links a.cta-sm { background:var(--green); color:#052012; font-weight:700; }
+    header { text-align:center; max-width:720px; margin:0 auto 28px; }
+    h1 { font-family:var(--display); font-size:clamp(30px,5vw,46px); line-height:1.08; letter-spacing:-.03em; margin-bottom:14px; } h1 span { color:var(--green); }
+    header p { color:var(--muted); font-size:17px; }
+    .stages { display:flex; gap:8px; flex-wrap:wrap; justify-content:center; margin:24px 0 28px; }
+    .st { background:var(--card); color:#CBD5E1; border:1px solid var(--line); padding:10px 16px; border-radius:12px; font-size:14px; font-weight:600; cursor:pointer; }
+    .st.active { background:var(--green); color:#052012; border-color:var(--green); }
+    .grid { display:grid; grid-template-columns:1fr 1.15fr; gap:22px; } @media(max-width:860px){ .grid{ grid-template-columns:1fr; } }
+    .panel { background:var(--card); border:1px solid var(--line); border-radius:20px; padding:24px; }
+    label { display:block; font-size:12px; font-weight:600; color:var(--muted); margin:0 0 6px; font-family:var(--mono); text-transform:uppercase; }
+    .field { margin-bottom:14px; }
+    input { width:100%; padding:11px 13px; border-radius:10px; border:1px solid var(--line); background:var(--bg); color:var(--ink); font-size:15px; }
+    .bubble { background:#005C4B; color:#FFF; border-radius:18px 18px 4px 18px; padding:22px 24px; font-size:16.5px; line-height:1.58; margin-top:12px; min-height:140px; }
+    button.btn { width:100%; margin-top:16px; padding:14px; border-radius:12px; border:none; background:var(--green); color:#052012; font-weight:800; font-size:16px; cursor:pointer; }
+    .up { margin-top:34px; background:linear-gradient(145deg,#0E241B,#0B141A); border:1.5px solid rgba(37,211,102,.42); border-radius:22px; padding:28px; display:flex; align-items:center; justify-content:space-between; gap:22px; flex-wrap:wrap; }
+    .up a { padding:14px 24px; border-radius:12px; background:var(--green); color:#052012; font-weight:800; text-decoration:none; white-space:nowrap; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav>
+      <a class="brand" href="./">Get-Paid <span>Tools</span></a>
+      <div class="nav-links">
+        <a href="./">Invoice Email Generator</a>
+        <a class="active" href="./dm-replies.html">DM &amp; WhatsApp Replies</a>
+        <a class="cta-sm" href="https://jarvismind5.gumroad.com/l/uiumwf" target="_blank" rel="noopener">All 60 Replies — $9</a>
+      </div>
+    </nav>
+    <header>
+      <h1>Turn “How Much?” Into<br/><span>Paid Orders.</span></h1>
+      <p>Pick the buyer message, enter your product and price, and copy a warm reply that actually gets an answer back.</p>
+    </header>
+    <div class="stages" id="stages"></div>
+    <div class="grid">
+      <div class="panel">
+        <div class="field"><label>Customer Name</label><input id="name" value="there" /></div>
+        <div class="field"><label>Product / Service</label><input id="item" value="the Facial Package" /></div>
+        <div class="field"><label>Price</label><input id="price" value="$49" /></div>
+        <div class="field"><label>Lower / Alternate Option</label><input id="alt" value="$29" /></div>
+        <div class="field"><label>Delivery / Availability Note</label><input id="extra" value="same-day slot open today" /></div>
+      </div>
+      <div class="panel">
+        <div style="font-family:var(--mono);font-size:12px;color:#6EE7B7;">READY TO COPY &amp; SEND</div>
+        <div class="bubble" id="out"></div>
+        <button class="btn" id="copyBtn" onclick="navigator.clipboard.writeText(document.getElementById('out').textContent).then(()=>{this.textContent='Copied! ✓';setTimeout(()=>this.textContent='Copy Reply',1300);})">Copy Reply</button>
+      </div>
+    </div>
+    <div class="up">
+      <div>
+        <div style="font-family:var(--mono);font-size:12px;color:#6EE7B7;">FULL KIT • $9 ONE-TIME</div>
+        <h3 style="font-family:var(--display);font-size:24px;margin:6px 0;">60 WhatsApp &amp; DM Sales Replies + Offline App</h3>
+        <p style="color:var(--muted);font-size:15px;">Prices, upsells, objections, follow-ups, COD/deposit confirmations &amp; closing replies. 7-day refund guarantee.</p>
+      </div>
+      <a href="https://jarvismind5.gumroad.com/l/uiumwf" target="_blank" rel="noopener">Get All 60 Replies — $9 →</a>
+    </div>
+  </div>
+  <script>
+    const T = [
+      { id:"price", label:"“How much?”", fn:d=>`Hi ${d.name}! ${d.item} is ${d.price} (${d.extra}). Want me to keep one aside for you?` },
+      { id:"exp", label:"“Too expensive”", fn:d=>`Totally understand, ${d.name}! ${d.price} is our best rate for the full quality — if you'd like to start smaller, we also have an option at ${d.alt}. Which feels better right now?` },
+      { id:"think", label:"“I’ll think about it”", fn:d=>`Of course, ${d.name}! No rush at all. Just so I don't miss anything — is it the price, timing, or choosing the right option for ${d.item}?` },
+      { id:"ghost", label:"Follow-Up (24h)", fn:d=>`Hey ${d.name} — quick check-in before today's batch closes! Still interested in ${d.item} (${d.price})? Happy to hold your spot.` },
+      { id:"close", label:"Close the Order", fn:d=>`Awesome — locking in ${d.item} for ${d.price} (${d.extra}). Reply YES with your address/preferred time and I'll confirm right away!` },
+    ];
+    let cur = T[0];
+    const st = document.getElementById("stages");
+    T.forEach(t => { const b = document.createElement("button"); b.className = "st"+(t.id===cur.id?" active":""); b.textContent=t.label; b.onclick=()=>{cur=t;[...st.children].forEach(c=>c.classList.remove("active"));b.classList.add("active");render();}; st.appendChild(b); });
+    function render() {
+      const d = { name:v("name")||"there", item:v("item")||"this item", price:v("price")||"[price]", alt:v("alt")||"[option]", extra:v("extra")||"ready now" };
+      document.getElementById("out").textContent = cur.fn(d);
+    }
+    const v = id => document.getElementById(id).value.trim();
+    ["name","item","price","alt","extra"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    render();
+  </script>
+</body>
+</html>
