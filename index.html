@@ -101,6 +101,10 @@
         </div>
         <div class="field"><label>Payment Link (optional)</label><input id="link" placeholder="https://pay.stripe.com/..." value="https://your-payment-link.com" /></div>
         <div class="field"><label>New Deadline / Pause Date</label><input id="deadline" value="Friday, Jan 3" /></div>
+        <label style="display:flex;align-items:center;gap:10px;text-transform:none;font-family:Inter,sans-serif;font-size:14px;color:#E2E8F0;cursor:pointer;margin-top:8px;">
+          <input type="checkbox" id="billingMode" style="width:18px;height:18px;accent-color:#F5A623;" />
+          Use “Billing Dept” sign-off (good-cop mode)
+        </label>
         <p class="hint">Nothing leaves your device. Zero tracking, zero accounts.</p>
       </div>
 
@@ -184,10 +188,12 @@
         due: document.getElementById("due").value.trim() || "[Due Date]",
         link: document.getElementById("link").value.trim() || "[Payment Link]",
         deadline: document.getElementById("deadline").value.trim() || "[Date]",
+        billing: document.getElementById("billingMode").checked,
       };
     }
     function render() {
       const d = vals();
+      if (d.billing) d.you = `Billing & Accounts (${d.you})`;
       fullSubj = cur.subj(d);
       fullBody = cur.body(d);
       document.getElementById("subjOut").textContent = fullSubj;
@@ -195,7 +201,8 @@
       document.getElementById("mailtoBtn").href = `mailto:?subject=${encodeURIComponent(fullSubj)}&body=${encodeURIComponent(fullBody)}`;
       document.getElementById("gmailBtn").href = `https://mail.google.com/mail/?view=cm&fs=1&su=${encodeURIComponent(fullSubj)}&body=${encodeURIComponent(fullBody)}`;
     }
-    ["client","you","inv","amt","proj","due","link","deadline"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    ["client","you","inv","amt","proj","due","link","deadline","billingMode"].forEach(id => document.getElementById(id).addEventListener("input", render));
+    document.getElementById("billingMode").addEventListener("change", render);
     function copyText(txt, btn, doneLabel) {
       navigator.clipboard.writeText(txt).then(() => {
         const old = btn.textContent;
