@@ -1,0 +1,17 @@
+# Get-Paid Tools
+
+> Free, zero-signup browser utilities for freelancers, solo founders, and small businesses — plus custom 9:16 SaaS launch videos.
+
+## Free Tools (Runs Locally in Browser, No Account Required)
+- [Free Overdue Invoice Email Generator](https://atuljaiswal1246.github.io/invoice-chaser/): Generate calm, firm overdue invoice reminder emails (Day 3, Day 7, Day 14 Pause-Work, Day 30 Final Notice, Scope Creep pushback, 50% deposit ask, and "Billing Dept" good-cop toggle).
+- [Free WhatsApp & DM Sales Reply Generator](https://atuljaiswal1246.github.io/invoice-chaser/dm-replies.html): Turn "how much?", "too expensive", and quiet DMs into confirmed orders with warm, non-pushy reply scripts.
+
+## Full Script Kits (Instant PDF + Offline Copy App)
+- [5 Free Get-Paid Scripts ($0+)](https://jarvismind5.gumroad.com/l/cqsnps)
+- [Freelancer Get-Paid Swipe File — 45 Scripts ($19)](https://jarvismind5.gumroad.com/l/srcozv)
+- [60 WhatsApp & DM Sales Replies ($9)](https://jarvismind5.gumroad.com/l/uiumwf)
+
+## Custom Vertical Launch Videos
+- [Custom 9:16 Launch Shorts Portfolio & Preview-First Page](https://atuljaiswal1246.github.io/invoice-chaser/launch-shorts.html): 25–30s 1080×1920 vertical launch promo videos built from your live URL (custom UI motion, voiceover, SFX & music bed mastered at -14 LUFS).
+  - Direct checkout ($79 flat): https://jarvismind5.gumroad.com/l/launch-short
+  - Fiverr ($80 / $150 / $250): https://www.fiverr.com/atuljaiswal1246/create-a-custom-9-16-saas-launch-promo-short-video-in-24h
